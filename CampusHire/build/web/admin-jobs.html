@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+
+
+<html>
+<head>
+    <title>Siswa-Gigs | Manage Jobs</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        td, th { border: 1px solid black; padding: 10px; }
+        .header { background-color: #eeeeee; }
+        .overview { text-align: center; background-color: #f9f9f9; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <table>
+        <tr class="header">
+            <td><b>SISWA-GIGS - MANAGE JOBS</b></td>
+            <td align="right">
+                <a href="admin-dashboard.html">Dashboard</a> |
+                <a href="admin-users.html">Manage Users</a> |
+                <a href="admin-jobs.html">Manage Jobs</a> |
+                <a href="login.html">Logout</a>
+            </td>
+        </tr>
+    </table>
+
+    <h3>All Job Listings</h3>
+
+    <!-- Job Summary -->
+    <table>
+        <tr class="header">
+            <th>Total Jobs</th>
+            <th>Active Jobs</th>
+            <th>Expired Jobs</th>
+        </tr>
+        <tr>
+            <td class="overview">3</td>
+            <td class="overview">2</td>
+            <td class="overview">1</td>
+        </tr>
+    </table>
+
+    <!-- Search Jobs -->
+    <form action="admin-jobs.html" method="GET">
+        <b>Search Job:</b>
+        <input type="text" name="keyword" placeholder="Enter job title">
+        <input type="submit" value="Search">
+    </form>
+
+    <br>
+
+    <!-- Job Records -->
+    <table>
+        <tr class="header">
+            <th>Job ID</th>
+            <th>Job Title</th>
+            <th>Category</th>
+            <th>Employer</th>
+            <th>Hourly Rate</th>
+            <th>Posting Date</th>
+            <th>Job Date</th>
+            <th>Application Deadline</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>J001</td>
+            <td>Event Photographer</td>
+            <td>IT & Media</td>
+            <td>Student Affairs (HEP)</td>
+            <td>RM 15.00 / hr</td>
+            <td>20 November 2026</td>
+            <td>30 November 2026</td>
+            <td>27 November 2026</td>
+            <td>Active</td>
+            <td><a href="#">Delete</a></td>
+        </tr>
+
+        <tr>
+            <td>J002</td>
+            <td>Library Book Cataloging</td>
+            <td>Admin Support</td>
+            <td>Main Campus Library</td>
+            <td>RM 10.00 / hr</td>
+            <td>15 November 2026</td>
+            <td>28 November 2026</td>
+            <td>25 November 2026</td>
+            <td>Active</td>
+            <td><a href="#">Delete</a></td>
+        </tr>
+
+        <tr>
+            <td>J003</td>
+            <td>Tech Symposium Usher</td>
+            <td>Event Crew</td>
+            <td>FSKM Dean Office</td>
+            <td>RM 12.00 / hr</td>
+            <td>1 November 2026</td>
+            <td>10 November 2026</td>
+            <td>7 November 2026</td>
+            <td>Expired</td>
+            <td><a href="#">Delete</a></td>
+        </tr>
+    </table>
+
+    <a href="admin-dashboard.html">Back to Dashboard</a>
+
+</body>
+</html>
+
+

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+
+
+<html>
+<head>
+    <title>Siswa-Gigs | Admin Dashboard</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        td, th { border: 1px solid black; padding: 10px; }
+        .header { background-color: #eeeeee; }
+        .overview { text-align: center; background-color: #f9f9f9; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <table>
+        <tr class="header">
+            <td><b>SISWA-GIGS - ADMIN DASHBOARD</b></td>
+            <td align="right">
+                <a href="admin-dashboard.html">Dashboard</a> |
+                <a href="admin-users.html">Manage Users</a> |
+                <a href="admin-jobs.html">Manage Jobs</a> |
+                <a href="login.html">Logout</a>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Admin Information -->
+    <h3>Admin Information</h3>
+
+    <p><b>Admin ID:</b> ADM001</p>
+    <p><b>Admin Name:</b> System Administrator</p>
+    <p><b>Login Date:</b> 23 November 2026</p>
+
+    <hr>
+
+    <!-- System Overview -->
+    <h3>1. System Overview</h3>
+
+    <table>
+        <tr class="header">
+            <th>Total Registered Users</th>
+            <th>Total Job Listings</th>
+            <th>Total Applications</th>
+            <th>Pending Applications</th>
+        </tr>
+        <tr>
+            <td class="overview">100 Users</td>
+            <td class="overview">25 Jobs</td>
+            <td class="overview">75 Applications</td>
+            <td class="overview">12 Applications</td>
+        </tr>
+    </table>
+
+    <!-- Job Overview -->
+    <h3>2. Job Listing Overview</h3>
+
+    <table>
+        <tr class="header">
+            <th>Active Jobs</th>
+            <th>Expired Jobs</th>
+        </tr>
+        <tr>
+            <td class="overview">20 Jobs</td>
+            <td class="overview">5 Jobs</td>
+        </tr>
+    </table>
+
+    <!-- Admin Functions -->
+    <h3>3. Admin Functions</h3>
+
+    <ul>
+        <li><a href="admin-users.html">Manage Registered Users</a></li>
+        <li><a href="admin-jobs.html">Manage Job Listings</a></li>
+    </ul>
+
+    <!-- Recent Activities -->
+    <h3>4. Recent System Activities</h3>
+
+    <table>
+        <tr class="header">
+            <th>Date</th>
+            <th>Activity</th>
+        </tr>
+        <tr>
+            <td>23 November 2026</td>
+            <td>New student account registered.</td>
+        </tr>
+        <tr>
+            <td>22 November 2026</td>
+            <td>New job listing created by Student Affairs Department.</td>
+        </tr>
+        <tr>
+            <td>21 November 2026</td>
+            <td>Expired job listing detected.</td>
+        </tr>
+    </table>
+
+</body>
+</html>
+
