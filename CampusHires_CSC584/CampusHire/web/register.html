@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Siswa-Gigs | Register</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body { font-family: Arial, sans-serif; margin: 30px; }
+            table { border-collapse: collapse; width: 480px; margin: auto; }
+            td, th { border: 1px solid black; padding: 8px; }
+            .header { background-color: #eeeeee; text-align: center; }
+            .note { font-size: 11px; color: red; }
+        </style>
+        <script>
+            function validateForm() {
+                var pass = document.getElementById("password").value;
+                var cpass = document.getElementById("confirmPassword").value;
+                if (pass !== cpass) {
+                    alert("Error: Passwords do not match!");
+                    return false;
+                }
+                alert("Validation success! Redirecting to login page.");
+                return true;
+            }
+        </script>
+    </head>
+    <body>
+        <form action="login.html" method="GET" onsubmit="return validateForm()">
+            <table>
+                <tr>
+                    <th colspan="2" class="header">New User Registration Form</th>
+                </tr>
+                <tr>
+                    <td>Account Role:</td>
+                    <td>
+                        <select name="role" required>
+                            <option value="">-- Select Role --</option>
+                            <option value="student">Student</option>
+                            <option value="employer">Employer (Dept / Vendor)</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Full Name / Dept Name:</td>
+                    <td><input type="text" name="fullname" required></td>
+                </tr>
+                <tr>
+                    <td>Matric No / Staff ID:</td>
+                    <td>
+                        <input type="text" name="user_id" pattern="[A-Za-z0-9]{6,10}" required>
+                        <div class="note">*Required: 6-10 alphanumeric characters</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Campus Email:</td>
+                    <td>
+                        <input type="email" name="email" required>
+                        <div class="note">*Must be a valid email format</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Primary Skill Set:</td>
+                    <td>
+                        <select name="skill">
+                            <option value="IT & Media">IT & Media</option>
+                            <option value="Admin Support">Admin Support</option>
+                            <option value="Event Crew">Event Crew</option>
+                            <option value="F&B / Retail">F&B / Retail</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td>
+                        <input type="password" id="password" name="password" minlength="6" required>
+                        <div class="note">*Minimum 6 characters</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Confirm Password:</td>
+                    <td><input type="password" id="confirmPassword" required></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Register">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        Already have an account? <a href="login.html">Login here</a>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>

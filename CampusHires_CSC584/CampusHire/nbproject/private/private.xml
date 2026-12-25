@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/index.html</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/login.html</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/job-details.html</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/job-listing.html</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/login.jsp</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/src/java/util/DBConnection.java</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/register.html</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/src/java/controller/RegisterServlet.java</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/src/java/controller/LoginServlet.java</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/src/java/dao/UserDAO.java</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/src/java/model/User.java</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/student/student-dashboard.jsp</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/student/job-listing.jsp</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/src/java/model/Payment.java</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/admin-dashboard.html</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/src/java/controller/LogoutServlet.java</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/index.jsp</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/student-dashboard.html</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/register.jsp</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/student/job-details.jsp</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/Nur%20Fadhilah/Documents/NetBeansProjects/CampusHires/CampusHire/src/java/controller/StudentServlet.java</file>
+        </group>
+    </open-files>
+</project-private>

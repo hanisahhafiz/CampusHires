@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+
+
+<html>
+<head>
+    <title>Siswa-Gigs | Manage Users</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        td, th { border: 1px solid black; padding: 10px; }
+        .header { background-color: #eeeeee; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <table>
+        <tr class="header">
+            <td><b>SISWA-GIGS - MANAGE USERS</b></td>
+            <td align="right">
+                <a href="admin-dashboard.html">Dashboard</a> |
+                <a href="admin-users.html">Manage Users</a> |
+                <a href="admin-jobs.html">Manage Jobs</a> |
+                <a href="login.html">Logout</a>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Registered Users</h3>
+
+    <!-- Search Users -->
+    <form action="admin-users.html" method="GET">
+        <b>Search User:</b>
+        <input type="text" name="keyword" placeholder="Enter name or email">
+        <input type="submit" value="Search">
+    </form>
+
+    <br>
+
+    <!-- User Records -->
+    <table>
+        <tr class="header">
+            <th>User ID</th>
+            <th>Full Name / Department</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Registration Date</th>
+            <th>Account Status</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>2024123456</td>
+            <td>Ahmad</td>
+            <td>ahmad@student.edu.my</td>
+            <td>Student</td>
+            <td>20 November 2026</td>
+            <td>Active</td>
+            <td>
+                <a href="#">Update</a> |
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>EMP001</td>
+            <td>Student Affairs Department (HEP)</td>
+            <td>hep@university.edu.my</td>
+            <td>Employer</td>
+            <td>18 November 2026</td>
+            <td>Active</td>
+            <td>
+                <a href="#">Update</a> |
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>EMP002</td>
+            <td>Main Campus Library</td>
+            <td>library@university.edu.my</td>
+            <td>Employer</td>
+            <td>15 November 2026</td>
+            <td>Inactive</td>
+            <td>
+                <a href="#">Update</a> |
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+    </table>
+
+    <a href="admin-dashboard.html">Back to Dashboard</a>
+
+</body>
+</html>

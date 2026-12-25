@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+        <title>Siswa-Gigs | Login</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body { font-family: Arial, sans-serif; margin: 30px; }
+            table { border-collapse: collapse; width: 400px; margin: auto; }
+            td, th { border: 1px solid black; padding: 10px; }
+            .header { background-color: #eeeeee; text-align: center; }
+        </style>
+    </head>
+    <body>
+        <!-- Form will submit to LoginServlet for HttpSession creation -->
+        <form action="student-dashboard.html" method="GET">
+            <table>
+                <tr>
+                    <th colspan="2" class="header">User Login (Session Authentication)</th>
+                </tr>
+                <tr>
+                    <td>Campus Email:</td>
+                    <td><input type="email" name="email" required></td>
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password" name="password" required></td>
+                </tr>
+                <tr>
+                    <td>Role (Storyboard Flow):</td>
+                    <td>
+                        <select name="role">
+                            <option value="student">Student</option>
+                            <option value="employer">Employer</option>
+                            <option value="admin">Admin</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Login">
+                        <input type="reset" value="Clear">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        No account yet? <a href="register.html">Register here</a><br><br>
+                        <a href="index.html">Back to Home</a>
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+        <br>
+        <!-- Storyboard Navigation Links for Demo -->
+        <table>
+            <tr>
+                <td style="background-color: #f9f9f9; font-size: 12px;">
+                    <b>Storyboard Session Routing Flow:</b><br>
+                    1. Student Login -> <a href="student-dashboard.html">student-dashboard.html</a><br>
+                    2. Employer Login -> <a href="employer-dashboard.html">employer-dashboard.html</a><br>
+                    3. Admin Login -> <a href="admin-dashboard.html">admin-dashboard.html</a>
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>
