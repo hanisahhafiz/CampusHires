@@ -1,1 +1,2 @@
-# CampusHires
+# CampusHire
+CampusHires Java Web Application
