@@ -1,0 +1,10 @@
+package dao;
+
+import model.Job;
+import java.sql; 
+import util.DBConnection;
+
+public class JobDao{
+public String Job(Job job)
+  
+}
