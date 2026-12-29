@@ -5,6 +5,21 @@ import java.sql;
 import util.DBConnection;
 
 public class JobDao{
-public String Job(Job job)
+public String Job(Job job){
+     String jobId = 
+     String employerId;
+     String jobTitle;
+     String category;
+     String location;
+     Date workDate;
+     Date postingDate;
+     Date applicationDeadline;
+     int totalHours;
+     double hourlyRate;
+     int slotCapacity;
+     int slotsFilled;
+     String description;
+     String jobStatus;
+}
   
 }
