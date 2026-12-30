@@ -1,25 +1,70 @@
 package dao;
 
 import model.Job;
-import java.sql; 
+import java.sql.*; 
 import util.DBConnection;
 
 public class JobDao{
-public String Job(Job job){
-     String jobId = 
-     String employerId;
-     String jobTitle;
-     String category;
-     String location;
-     Date workDate;
-     Date postingDate;
-     Date applicationDeadline;
-     int totalHours;
-     double hourlyRate;
-     int slotCapacity;
-     int slotsFilled;
-     String description;
-     String jobStatus;
+public String addJob(Job job){
+     String jobId = job.getJobId();
+     String employerId = job.getEmployerId();
+     String jobTitle = job.getJobTitle();
+     String category = job.getCategory();
+     String location = job.getLocation();
+     Date workDate = job.getWorkDate();
+     Date postingDate = job.getPostingDate();
+     Date applicationDeadline = job.getApplicationDeadline();
+     int totalHours = job.getTotalHours();
+     double hourlyRate = job.getHourlyRate();
+     int slotCapacity = job.getSlotCapacity();
+     int slotsFilled = job.getSlotsFilled();
+     String description = job.getDescription();
+     String jobStatus = job.getJobStatus();
+
+     Connection con = null;
+     Statement st= null;
+     PreparedStatement ps = null;
+     ResultSet rs = null;
+     int id = 1;
+
+     try{
+     con = DBConnection.createConnection();
+     st = con.createStatement();
+     rs = st.executeQuery ("SELECT* FROM JOB");
+
+               while (rs.next()) {
+               id = rs.getInt("ID");
+               id++;
+               }
+     String query = "INSERT INTO JOB (JOBID, EMPLOYERID,JOBTITLE,CATEGORY,LOCATION,WORKDATE,POSTINGDATE,APPLICATIONDEADLINE, TOTALHOURS, HOURLYRATE,SLOTCAPACITY,SLOTSFILLED,DESCRIPTION,JOBSTATUS )"
+ VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)";
+            ps = con.prepareStatement(query);
+            ps.setString(1, jobId);
+            ps.setString(2, employerId);
+            ps.setString(3, jobTitle);
+            ps.setString(4, category);
+            ps.setString(5, location);
+            ps.setDate(6, workDate);
+            ps.setDate(7, postingDate);
+            ps.setDate(8, applicationDeadline);
+            ps.setInt(9, totalHours);
+            ps.setDouble(10, hourlyRate);
+            ps.setInt(11, slotCapacity);
+            ps.setInt(12, slotsFilled);
+            ps.setString(13, description);
+            ps.setString(14, jobStatus);
+
+            int i = ps.executeUpdate();
+
+            if(i!=0){
+            return "SUCCESS";
+            }
+            }catch(SQLException e){
+            e.printStackTrace();
+            }
+            }
+            return "FAIL";
+            
 }
   
 }
