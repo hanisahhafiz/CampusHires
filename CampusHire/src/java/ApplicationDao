@@ -1,1 +1,63 @@
+package dao;
 
+import java.sql.*;
+import model.Application;
+import util.DBConnection;
+
+public class ApplicationDAO {
+
+    public String addApplication(Application application) {
+        String applicationId = application.getApplicationId();
+        String jobId = application.getJobId();
+        String studentId = application.getStudentId();
+        Date applicationDate = application.getApplicationDate();
+        String applicationStatus = application.getApplicationStatus();
+
+        Connection con = null;
+        Statement st = null;
+        PreparedStatement ps = null;
+        ResultSet rs = null;
+        int id = 1;
+
+        try {
+            con = DBConnection.createConnection();
+            st = con.createStatement();
+            rs = st.executeQuery("SELECT * FROM APPLICATION");
+
+            while (rs.next()) {
+                id = rs.getInt("ID");
+                id++;
+            }
+
+            String query = "INSERT INTO APPLICATION ("
+                    + "APPLICATIONID, JOBID, STUDENTID, APPLICATIONDATE, APPLICATIONSTATUS"
+                    + ") VALUES (?, ?, ?, ?, ?)";
+
+            ps = con.prepareStatement(query);
+            ps.setString(1, applicationId);
+            ps.setString(2, jobId);
+            ps.setString(3, studentId);
+            ps.setDate(4, applicationDate);
+            ps.setString(5, applicationStatus);
+
+            int i = ps.executeUpdate();
+            if (i != 0) {
+                return "SUCCESS";
+            }
+
+        } catch (SQLException e) {
+            e.printStackTrace();
+        } finally {
+            try {
+                if (rs != null) rs.close();
+                if (st != null) st.close();
+                if (ps != null) ps.close();
+                if (con != null) con.close();
+            } catch (SQLException e) {
+                e.printStackTrace();
+            }
+        }
+
+        return "FAIL";
+    }
+}
